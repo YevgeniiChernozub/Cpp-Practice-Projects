@@ -1,0 +1,1 @@
+Simple prime number checker.

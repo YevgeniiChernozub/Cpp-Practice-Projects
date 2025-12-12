@@ -1,0 +1,1 @@
+Sum all even numbers in an array.

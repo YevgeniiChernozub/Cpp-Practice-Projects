@@ -1,0 +1,1 @@
+Calculate GCD and LCM.
